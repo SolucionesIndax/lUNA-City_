@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNACITY | Metal & Night</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- PayPal SDK -->
+    <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD"></script>
+</head>
+
+<body>
+
+    <!-- Melting Moon Decorations (SVG Drips) -->
+    <div class="melting-moon m-1">
+        <svg viewBox="0 0 100 150" fill="white">
+            <path
+                d="M50,10 C25,10 10,35 10,60 C10,120 50,140 50,140 C50,140 90,120 90,60 C90,35 75,10 50,10 M50,120 C40,120 35,110 35,100 C35,90 40,85 45,85 C50,85 55,90 55,100 C55,110 60,110 65,110 C70,110 75,100 75,90 C75,70 65,55 50,55 C35,55 25,70 25,90 C25,110 35,130 50,135"
+                opacity="0.8" />
+            <circle cx="45" cy="115" r="3" />
+            <circle cx="60" cy="125" r="4" />
+        </svg>
+    </div>
+
+    <div class="melting-moon m-2">
+        <svg viewBox="0 0 100 150" fill="white">
+            <path
+                d="M50,10 C25,10 10,35 10,60 C10,120 50,140 50,140 C50,140 90,120 90,60 C90,35 75,10 50,10 M50,120 C40,120 35,110 35,100 C35,90 40,85 45,85 C50,85 55,90 55,100 C55,110 60,110 65,110"
+                opacity="0.6" />
+            <circle cx="50" cy="130" r="5" />
+        </svg>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container"
+            style="display: flex; justify-content: space-between; align-items: center; max-width: 1600px; margin: 0 auto; padding: 0 4rem;">
+            <div class="nav-links">
+                <a href="#shop" data-i18n="nav_shop">Shop</a>
+                <a href="#instagram" data-i18n="nav_catalog">Catalog</a>
+            </div>
+
+            <div class="logo-top">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="LUNACITY Original Logo">
+                </a>
+            </div>
+
+            <div class="nav-icons" style="display: flex; gap: 2rem; align-items: center;">
+                <a href="#" id="lang-toggle-btn"
+                    style="font-size: 0.7rem; color: #fff; text-decoration: none; letter-spacing: 0.2rem;">ES/EN</a>
+                <a href="#" id="cart-toggle-btn" style="position: relative; color: #fff; font-size: 1.2rem;">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-counter"
+                        style="position: absolute; top: -10px; right: -12px; background: #fff; color: #000; font-size: 0.6rem; padding: 2px 6px; border-radius: 50%; font-weight: 900; display: none;">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1 class="chrome-text" data-i18n="brand_name">LUNACITY</h1>
+        <p style="letter-spacing: 1.5em; margin-top: 2rem; font-size: 0.9rem; opacity: 0.4;" data-i18n="hero_phrase">
+            SEIZE THE NIGHT</p>
+        <a href="#shop" class="btn-metallic" style="margin-top: 5rem;" data-i18n="hero_btn_shop">Explore Drop</a>
+    </section>
+
+    <!-- Products -->
+    <section id="shop" class="container" style="padding: 10rem 4rem;">
+        <h2 style="font-size: 3rem; margin-bottom: 5rem; text-align: center;" data-i18n="shop_title">Moon Drops</h2>
+        <div id="product-grid" class="product-grid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- Instagram Catalog Section -->
+    <section id="instagram" class="container" style="padding: 10rem 4rem; border-top: 1px solid #111;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 4rem;">
+            <div>
+                <h2 style="font-size: 2.5rem;" data-i18n="ig_title">Catalog @_.lunacity._</h2>
+                <p style="color: var(--text-muted); margin-top: 1rem;" data-i18n="ig_desc">Latest drops and street
+                    inspiration.</p>
+            </div>
+            <a href="https://www.instagram.com/_.lunacity._/" target="_blank" class="btn-metallic"
+                style="background: transparent; color: white; border: 1px solid #333;">Follow Us</a>
+        </div>
+
+        <div class="instagram-grid">
+            <!-- Simulated IG embeds -->
+            <div class="ig-item"><img src="assets/images/hoodie.png" alt="IG Post"></div>
+            <div class="ig-item"><img src="assets/images/tee.png" alt="IG Post"></div>
+            <div class="ig-item"><img src="assets/images/beanie.png" alt="IG Post"></div>
+            <div class="ig-item"><img
+                    src="https://images.unsplash.com/photo-1552068751-34cb5cf055b3?q=80&w=600&auto=format&fit=crop"
+                    alt="IG Post"></div>
+            <div class="ig-item"><img
+                    src="https://images.unsplash.com/photo-1554568218-0f1715e72254?q=80&w=600&auto=format&fit=crop"
+                    alt="IG Post"></div>
+            <div class="ig-item"><img
+                    src="https://images.unsplash.com/photo-1578681994506-b8f463449011?q=80&w=600&auto=format&fit=crop"
+                    alt="IG Post"></div>
+        </div>
+    </section>
+
+    <!-- Side Cart -->
+    <div id="side-cart">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem;">
+            <h3 data-i18n="cart_title">Your Bag</h3>
+            <button id="close-cart-btn"
+                style="background: none; border: none; color: #fff; cursor: pointer; font-size: 1.5rem;"><i
+                    class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div id="cart-container" style="flex-grow: 1; overflow-y: auto;">
+            <!-- Cart items -->
+        </div>
+
+        <div style="border-top: 1px solid #222; padding-top: 3rem;">
+            <div
+                style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-size: 1.2rem; font-weight: 800;">
+                <span data-i18n="cart_total">Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+
+            <!-- PayPal Button -->
+            <div id="paypal-button-container"></div>
+
+            <p style="text-align: center; font-size: 0.6rem; color: #444; margin-top: 2rem;">LUNACITY SECURE CHECKOUT •
+                GLOBAL SHIPPING</p>
+        </div>
+    </div>
+
+    <div id="global-overlay"
+        style="position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 1500; display: none; backdrop-filter: blur(5px);">
+    </div>
+
+    <!-- Footer -->
+    <footer style="padding: 10rem 4rem; text-align: center; border-top: 1px solid #111;">
+        <img src="assets/images/logo.png" style="height: 100px; opacity: 0.2; margin-bottom: 4rem;" alt="Logo">
+        <div style="color: #444; font-size: 0.7rem; letter-spacing: 0.3em;">
+            © 2026 LUNACITY PREMIUM CLOTHING. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+    <div id="notification">Notification</div>
+
+    <!-- SCRIPTS -->
+    <script src="js/state.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+
+</html>
